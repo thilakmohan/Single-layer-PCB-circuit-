@@ -1,0 +1,10 @@
+Board Information Report
+Filename     : C:\Users\venky\Desktop\Water_updated\water\water\PCB2_new_up.PcbDoc
+Date         : 24-Aug-26
+Time         : 5:26:28 PM
+Time Elapsed : 00:00:00
+
+General
+    Board Size, 144.145mmx80.645mm
+    Components on board, 12
+count : 2
